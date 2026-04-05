@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Видеонаблюдение и СКУД</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0f1115;
+  color: #fff;
+}
+
+/* Контейнер */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #0f1115, #1c1f26);
+}
+
+.hero h1 {
+  font-size: 42px;
+  line-height: 1.2;
+}
+
+.hero p {
+  color: #aaa;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  border-radius: 8px;
+  text-decoration: none;
+  color: #fff;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,123,255,0.3);
+}
+
+/* Карточки */
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: #1c1f26;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Секции */
+.section {
+  padding: 60px 0;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+}
+
+/* Форма */
+form {
+  background: #1c1f26;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+input, button {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Адаптив */
+@media (min-width: 768px) {
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 56px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>Видеонаблюдение и СКУД под ключ</h1>
+    <p>Контроль сотрудников, товара и процессов — 24/7 с телефона</p>
+
+    <a href="#" class="btn">Получить расчет</a>
+    <a href="#" class="btn">Написать в WhatsApp</a>
+  </div>
+</section>
+
+<!-- ПРОБЛЕМЫ -->
+<section class="section">
+  <div class="container">
+    <h2>Типичные проблемы бизнеса</h2>
+
+    <div class="grid grid-3">
+      <div class="card">Нет контроля сотрудников</div>
+      <div class="card">Пропадают товары</div>
+      <div class="card">Слепые зоны</div>
+      <div class="card">Нет удаленного доступа</div>
+      <div class="card">Сбои системы</div>
+      <div class="card">Нет ответственности</div>
+    </div>
+  </div>
+</section>
+
+<!-- РЕШЕНИЕ -->
+<section class="section">
+  <div class="container">
+    <h2>Что вы получите</h2>
+
+    <div class="grid grid-3">
+      <div class="card">Контроль 24/7</div>
+      <div class="card">Доступ с телефона</div>
+      <div class="card">Стабильную систему</div>
+    </div>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="section">
+  <div class="container">
+    <h2>Услуги</h2>
+
+    <div class="grid grid-3">
+      <div class="card">Видеонаблюдение</div>
+      <div class="card">СКУД</div>
+      <div class="card">СКС</div>
+      <div class="card">Охранные системы</div>
+      <div class="card">Обслуживание</div>
+    </div>
+  </div>
+</section>
+
+<!-- КЕЙСЫ -->
+<section class="section">
+  <div class="container">
+    <h2>Кейсы</h2>
+
+    <div class="card">
+      Склад 1200 м² — 18 камер → полный контроль
+    </div>
+
+    <div class="card">
+      Магазин — контроль персонала и кассы
+    </div>
+  </div>
+</section>
+
+<!-- ФОРМА -->
+<section class="section">
+  <div class="container">
+    <h2>Получите расчет</h2>
+
+    <form>
+      <input type="text" placeholder="Имя">
+      <input type="tel" placeholder="Телефон">
+      <button>Отправить заявку</button>
+    </form>
+  </div>
+</section>
+
+</body>
+</html>
